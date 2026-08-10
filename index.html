@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether Life | Premier Life Insurance & Wealth Protection</title>
+  <meta name="description" content="Calculate your personalized life insurance premiums, analyze coverage needs with the DIME method, compare term and whole life policies, and track claims seamlessly.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <span>Aether<span style="color: var(--primary);">Life</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#calculator">Calculator</a></li>
+        <li><a href="#needs-quiz">Needs Wizard</a></li>
+        <li><a href="#policies">Compare Plans</a></li>
+        <li><a href="#claims">Claim Portal</a></li>
+        <li><a href="#faqs">FAQs</a></li>
+      </ul>
+
+      <a href="#calculator" class="btn btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+        Instant Quote
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Instant Underwriting Algorithm
+        </div>
+        <h1 class="hero-title">Protect What Matters Most With <span class="gradient-text">Precision Life Cover</span></h1>
+        <p class="hero-subtitle">Experience next-generation life insurance. Calculate instant actuarial rates, assess financial coverage needs, and lock in rates guaranteed for up to 30 years.</p>
+        
+        <div class="hero-actions">
+          <a href="#calculator" class="btn btn-primary" style="padding: 0.9rem 2rem; font-size: 1.05rem;">Estimate Premium Now</a>
+          <a href="#needs-quiz" class="btn btn-secondary" style="padding: 0.9rem 1.8rem; font-size: 1.05rem;">Coverage Quiz</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num" data-target="99" data-suffix="%">0%</div>
+            <div class="stat-label">Claim Payout Ratio</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="4" data-prefix="$" data-suffix="B+">$0B+</div>
+            <div class="stat-label">Death Benefits Paid</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="150" data-suffix="k+">0k+</div>
+            <div class="stat-label">Families Protected</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Card -->
+      <div class="hero-visual-card">
+        <div class="visual-badge">Guaranteed Rate</div>
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+          <div style="width: 48px; height: 48px; background: rgba(16,185,129,0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <div>
+            <h4 style="font-size: 1.1rem; color: var(--text-main);">Term Life 20-Year Guarantee</h4>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Super Preferred Non-Smoker Tier</span>
+          </div>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-glass); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1.5rem;">
+          <div style="display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 0.5rem;">
+            <span style="color: var(--text-muted);">Sum Assured Payout:</span>
+            <strong style="color: var(--text-main); font-family: var(--font-heading);">$1,000,000</strong>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 0.5rem;">
+            <span style="color: var(--text-muted);">Lock Period:</span>
+            <strong style="color: var(--text-main);">20 Years Fixed</strong>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-size: 0.9rem;">
+            <span style="color: var(--text-muted);">Monthly Premium:</span>
+            <strong style="color: var(--primary); font-family: var(--font-heading); font-size: 1.2rem;">$38.50 / mo</strong>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <span class="badge" style="font-size: 0.75rem;">✔ Tax-Free Benefit</span>
+          <span class="badge" style="font-size: 0.75rem;">✔ Living Care Add-on</span>
+          <span class="badge" style="font-size: 0.75rem;">✔ 24-hr Payout</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Calculator Section -->
+  <section class="calculator-section" id="calculator">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Interactive Underwriting Engine</div>
+        <h2>Instant Premium Calculator</h2>
+        <p>Adjust your parameters to see real-time, actuarially accurate premium estimates tailored to your health profile and age.</p>
+      </div>
+
+      <div class="calc-grid">
+        <!-- Form Inputs Card -->
+        <div class="glass-card">
+          <!-- Age Slider -->
+          <div class="form-group">
+            <div class="form-label">
+              <span>Your Current Age</span>
+              <span class="val-tag"><span id="age-val">30</span> Years Old</span>
+            </div>
+            <input type="range" class="range-slider" id="calc-age" min="18" max="75" value="30">
+          </div>
+
+          <!-- Coverage Amount Slider -->
+          <div class="form-group">
+            <div class="form-label">
+              <span>Coverage Amount (Sum Assured)</span>
+              <span class="val-tag" id="coverage-val">$500,000</span>
+            </div>
+            <input type="range" class="range-slider" id="calc-coverage" min="50000" max="2000000" step="25000" value="500000">
+          </div>
+
+          <!-- Policy Term Duration -->
+          <div class="form-group">
+            <div class="form-label">
+              <span>Policy Duration Term</span>
+            </div>
+            <select class="input-field" id="calc-term" style="cursor: pointer;">
+              <option value="10">10 Years Term</option>
+              <option value="15">15 Years Term</option>
+              <option value="20" selected>20 Years Term (Popular)</option>
+              <option value="30">30 Years Term</option>
+              <option value="whole">Whole Life (Permanent Cover)</option>
+            </select>
+          </div>
+
+          <!-- Gender Selection -->
+          <div class="form-group">
+            <div class="form-label"><span>Gender</span></div>
+            <div class="option-pills">
+              <label class="pill-option">
+                <input type="radio" name="gender" value="male" checked>
+                <span class="pill-label">Male</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="gender" value="female">
+                <span class="pill-label">Female</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Tobacco Usage -->
+          <div class="form-group">
+            <div class="form-label"><span>Tobacco / Smoker Status</span></div>
+            <div class="option-pills">
+              <label class="pill-option">
+                <input type="radio" name="smoker" value="no" checked>
+                <span class="pill-label">Non-Smoker</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="smoker" value="yes">
+                <span class="pill-label">Tobacco User</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Health Risk Tier -->
+          <div class="form-group">
+            <div class="form-label"><span>Health Underwriting Tier</span></div>
+            <div class="option-pills" style="grid-template-columns: repeat(2, 1fr);">
+              <label class="pill-option">
+                <input type="radio" name="health" value="super_preferred">
+                <span class="pill-label">Super Preferred</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="health" value="preferred" checked>
+                <span class="pill-label">Preferred</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="health" value="standard">
+                <span class="pill-label">Standard</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="health" value="substandard">
+                <span class="pill-label">Substandard</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Rider Add-ons -->
+          <div class="form-group">
+            <div class="form-label"><span>Optional Coverage Riders</span></div>
+            <div class="option-pills" style="grid-template-columns: 1fr;">
+              <label class="pill-option" style="text-align: left;">
+                <input type="checkbox" id="rider-ci" value="ci">
+                <span class="pill-label" style="text-align: left; display: flex; justify-content: space-between;">
+                  <span>Critical Illness Benefit</span>
+                  <span style="color: var(--primary);">+$7.50/mo</span>
+                </span>
+              </label>
+              <label class="pill-option">
+                <input type="checkbox" id="rider-adb" value="adb">
+                <span class="pill-label" style="text-align: left; display: flex; justify-content: space-between;">
+                  <span>Accidental Death Payout Double</span>
+                  <span style="color: var(--primary);">+$3.30/mo</span>
+                </span>
+              </label>
+              <label class="pill-option">
+                <input type="checkbox" id="rider-wop" value="wop">
+                <span class="pill-label" style="text-align: left; display: flex; justify-content: space-between;">
+                  <span>Disability Waiver of Premium</span>
+                  <span style="color: var(--primary);">+$2.10/mo</span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Frequency Toggle -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <div class="form-label"><span>Payment Frequency</span></div>
+            <div class="option-pills">
+              <label class="pill-option">
+                <input type="radio" name="frequency" value="monthly" checked>
+                <span class="pill-label">Monthly</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="frequency" value="annual">
+                <span class="pill-label">Annual (Save 5%)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Result Box -->
+        <div class="glass-card calc-result-box">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">Estimated Premium</span>
+              <span class="badge" style="margin-bottom: 0;">Rate Guaranteed</span>
+            </div>
+
+            <div class="result-amount" id="calculated-price">$42</div>
+            <div class="result-period" id="calculated-period">/ month</div>
+
+            <ul class="breakdown-list">
+              <li class="breakdown-item">
+                <span>Base Death Benefit Cost:</span>
+                <span id="breakdown-base">$37/mo</span>
+              </li>
+              <li class="breakdown-item">
+                <span>Selected Riders Total:</span>
+                <span id="breakdown-riders">$5/mo</span>
+              </li>
+              <li class="breakdown-item">
+                <span>Estimated Tax Relief Savings:</span>
+                <span id="breakdown-tax" style="color: var(--primary);">$100/yr</span>
+              </li>
+            </ul>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <button class="btn btn-primary" id="get-quote-btn" style="width: 100%; padding: 1rem; font-size: 1.05rem;">
+              Lock In This Rate & Apply →
+            </button>
+            <p style="font-size: 0.8rem; color: var(--text-dim); text-align: center; margin-top: 0.75rem;">
+              No medical examination required for qualified standard amounts up to $1,000,000.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIME Coverage Needs Wizard Section -->
+  <section class="quiz-section" id="needs-quiz">
+    <div class="container quiz-container">
+      <div class="section-header">
+        <div class="badge">Financial Planning Tool</div>
+        <h2>How Much Life Insurance Do You Need?</h2>
+        <p>Use the actuarial DIME Method (Debt, Income, Mortgage, Education) to calculate your exact financial protection target.</p>
+      </div>
+
+      <div class="glass-card">
+        <div class="quiz-progress-bar">
+          <div class="quiz-progress-fill"></div>
+        </div>
+
+        <!-- Step 1: Debts & Funeral -->
+        <div class="quiz-step active" data-step="1">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Step 1: Outstanding Short-Term Debts</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Enter your total short-term liabilities (credit cards, auto loans, personal loans, medical bills).</p>
+
+          <div class="form-group">
+            <label class="form-label">Total Debt Liabilities ($)</label>
+            <input type="number" class="input-field" id="quiz-debt" placeholder="e.g. 25000" value="25000">
+          </div>
+        </div>
+
+        <!-- Step 2: Income Replacement -->
+        <div class="quiz-step" data-step="2">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Step 2: Annual Income Replacement</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">How much annual income does your family depend on, and for how many years?</p>
+
+          <div class="form-group">
+            <label class="form-label">Annual Gross Income ($)</label>
+            <input type="number" class="input-field" id="quiz-income" placeholder="e.g. 75000" value="75000">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Years of Support Required</label>
+            <input type="number" class="input-field" id="quiz-years" placeholder="e.g. 15" value="15">
+          </div>
+        </div>
+
+        <!-- Step 3: Mortgage & Education -->
+        <div class="quiz-step" data-step="3">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Step 3: Mortgage & Child Education</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Ensure your home is paid off and college funds are fully secured.</p>
+
+          <div class="form-group">
+            <label class="form-label">Remaining Mortgage Balance ($)</label>
+            <input type="number" class="input-field" id="quiz-mortgage" placeholder="e.g. 350000" value="350000">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Number of Dependent Children</label>
+            <input type="number" class="input-field" id="quiz-kids" placeholder="e.g. 2" value="2">
+          </div>
+        </div>
+
+        <!-- Step 4: Existing Assets -->
+        <div class="quiz-step" data-step="4">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Step 4: Current Liquid Assets & Savings</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Subtract your current savings, investments, or existing life insurance policies.</p>
+
+          <div class="form-group">
+            <label class="form-label">Total Liquid Savings & Investments ($)</label>
+            <input type="number" class="input-field" id="quiz-savings" placeholder="e.g. 50000" value="50000">
+          </div>
+        </div>
+
+        <!-- Wizard Navigation -->
+        <div class="quiz-nav">
+          <button class="btn btn-secondary" id="quiz-prev-btn" style="display: none;">← Previous</button>
+          <button class="btn btn-primary" id="quiz-next-btn" style="margin-left: auto;">Next Step →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Policy Matrix Comparison Section -->
+  <section class="policies-section" id="policies">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Product Catalog</div>
+        <h2>Compare Life Insurance Plans</h2>
+        <p>Choose between pure protection temporary term coverage or permanent cash-accumulating wealth policies.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="all">All Plans</button>
+        <button class="tab-btn" data-filter="term">Term Life</button>
+        <button class="tab-btn" data-filter="whole">Whole Life</button>
+        <button class="tab-btn" data-filter="universal">Universal Life (ULIP)</button>
+      </div>
+
+      <!-- Policy Cards Grid -->
+      <div class="policy-grid">
+        <!-- Term Card -->
+        <div class="glass-card policy-card featured" data-category="term">
+          <div>
+            <div class="policy-type">Pure Risk Protection</div>
+            <h3 class="policy-name">Level Term Life</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">High coverage amount at the lowest initial monthly cost for fixed durations (10-30 years).</p>
+            
+            <ul class="policy-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Guaranteed Fixed Premiums
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Tax-Free Payout to Beneficiaries
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Convertible to Permanent Life
+              </li>
+            </ul>
+          </div>
+          <a href="#calculator" class="btn btn-primary" style="width: 100%;">Select Term Cover</a>
+        </div>
+
+        <!-- Whole Life Card -->
+        <div class="glass-card policy-card" data-category="whole">
+          <div>
+            <div class="policy-type" style="color: var(--secondary);">Lifetime Guarantee</div>
+            <h3 class="policy-name">Guaranteed Whole Life</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Permanent protection for your entire lifetime with guaranteed cash value accumulation.</p>
+            
+            <ul class="policy-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Never Expires (Coverage to Age 100)
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Guaranteed Cash Value Growth
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Policy Loan Privileges
+              </li>
+            </ul>
+          </div>
+          <a href="#calculator" class="btn btn-gold" style="width: 100%;">Select Whole Life</a>
+        </div>
+
+        <!-- Universal Life Card -->
+        <div class="glass-card policy-card" data-category="universal">
+          <div>
+            <div class="policy-type" style="color: #6366F1;">Flexible Wealth</div>
+            <h3 class="policy-name">Indexed Universal Life</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Flexible premium structure paired with cash accumulation linked to market index benchmarks.</p>
+            
+            <ul class="policy-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Adjustable Death Benefit
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Downside Market Floor Protection
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Tax-Deferred Growth & Withdrawals
+              </li>
+            </ul>
+          </div>
+          <a href="#calculator" class="btn btn-secondary" style="width: 100%;">Select Universal Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Claims Portal Tracker Section -->
+  <section class="claims-section" id="claims">
+    <div class="container">
+      <div class="claims-grid">
+        <div>
+          <div class="badge">Accelerated Payout System</div>
+          <h2 style="font-size: 2.4rem; margin-bottom: 1rem;">Transparent Claim Settlement & Live Tracking</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">We prioritize compassionate, rapid claim settlement. Most verified claim payouts are completed within 3 business days.</p>
+
+          <div class="timeline">
+            <div class="timeline-item active">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">1. Claim Intimation</h4>
+              <p class="timeline-desc">Submit death notice and policy reference online or through our 24/7 hotline.</p>
+            </div>
+
+            <div class="timeline-item active">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">2. Document Verification</h4>
+              <p class="timeline-desc">Upload death certificate, claimant identification, and physician statements.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">3. Underwriting Approval</h4>
+              <p class="timeline-desc">Auditor confirms active status and beneficiary entitlement.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">4. Direct Wire Transfer</h4>
+              <p class="timeline-desc">Tax-free benefit deposited directly to beneficiary bank accounts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Tracker Box -->
+        <div class="glass-card">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Track Existing Claim Status</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">Enter your assigned Claim ID to check live audit progress.</p>
+
+          <div style="display: flex; gap: 0.75rem; margin-bottom: 1rem;">
+            <input type="text" class="input-field" id="claim-id-input" placeholder="e.g. CLM-88420" value="CLM-88420">
+            <button class="btn btn-primary" id="track-claim-btn" style="flex-shrink: 0;">Track Claim</button>
+          </div>
+
+          <div id="claim-result-box">
+            <div style="margin-top: 1rem; padding: 1.25rem; background: rgba(255,255,255,0.03); border: 1px solid var(--border-glass); border-radius: 12px;">
+              <span style="font-size: 0.85rem; color: var(--text-dim);">Ready to audit query. Click Track Claim above.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="faq-section" id="faqs">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Knowledge Hub</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Clear answers to common questions about life insurance coverage, medical exams, and beneficiaries.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question">
+            <span>What is the difference between Term and Whole Life Insurance?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Term Life Insurance covers you for a set period (e.g., 10, 20, or 30 years) and pays a death benefit only if you pass away during that period. Whole Life Insurance covers your entire lifetime and includes a savings element (cash value) that grows over time.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is the life insurance payout taxable to my beneficiaries?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Generally, life insurance death benefits paid to beneficiaries are completely tax-free under federal income tax laws. Beneficiaries receive the full lump-sum payout without income tax deductions.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do I need a medical exam to get covered?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We offer Instant Accelerated Underwriting for applicants under age 50 seeking up to $1,000,000 in coverage. Qualifying applicants can skip medical exams and get approved in under 24 hours.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I change my policy beneficiaries later?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, unless you have designated an irrevocable beneficiary, you can update your primary and contingent beneficiaries at any time through our online customer dashboard.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Component -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <h3 id="modal-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Modal Title</h3>
+      <div id="modal-body">Modal content goes here...</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <span>Aether<span style="color: var(--primary);">Life</span></span>
+          </a>
+          <p class="footer-desc">State-of-the-art actuarial life insurance underwriting and wealth preservation platform.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#policies">Term Life Insurance</a></li>
+            <li><a href="#policies">Whole Life Insurance</a></li>
+            <li><a href="#policies">Universal Life (IUL)</a></li>
+            <li><a href="#calculator">Riders & Add-ons</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="#calculator">Premium Calculator</a></li>
+            <li><a href="#needs-quiz">DIME Needs Quiz</a></li>
+            <li><a href="#claims">Claim Tracker</a></li>
+            <li><a href="#faqs">Knowledge Hub</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Security & Compliance</h4>
+          <p style="font-size: 0.85rem; color: var(--text-dim); margin-bottom: 1rem;">Rated A+ (Superior) by AM Best. Regulated by State Insurance Commissioners.</p>
+          <div style="display: flex; gap: 0.5rem;">
+            <span class="badge" style="font-size: 0.75rem; color: var(--secondary); border-color: rgba(245,158,11,0.3);">SSL Encrypted</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Aether Life Insurance Inc. All rights reserved. | <a href="life insurance.md" style="color: var(--primary); text-decoration: underline;">View Domain Architecture Specs (life insurance.md)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
